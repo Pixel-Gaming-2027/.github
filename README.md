@@ -10,8 +10,8 @@
 Pixel Gaming 2027 - top gaming software, boosters and performance tools - 2027 edition.
 
 ## Repositories
-- [Pixel-Fortnite-2027](https://github.com/Pixel-Gaming-2027/Pixel-Fortnite-2027)
-- [Pixel-Counter-Strike-2-2027](https://github.com/Pixel-Gaming-2027/Pixel-Counter-Strike-2-2027)
+- [Pixel-NBA-2K26-2027](https://github.com/Pixel-Gaming-2027/Pixel-NBA-2K26-2027)
+- [Pixel-Forza-Horizon-5-2027](https://github.com/Pixel-Gaming-2027/Pixel-Forza-Horizon-5-2027)
 
 ## Contacts
 - Website: [macboost-labs-2027.netlify.app](https://macboost-labs-2027.netlify.app/)
